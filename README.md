@@ -11,7 +11,7 @@ This repo holds notes and a copy of the hand-written profile files. It never hol
 - Survey: done. See [notes/01-survey.md](notes/01-survey.md).
 - Bring-up: plays on the AYN Thor at 30 fps on Turnip and on the system driver, after a memory layout fix. See [notes/02-bring-up.md](notes/02-bring-up.md).
 - Open: text flickers in menus on Qualcomm's own driver only. See [notes/03-qualcomm-text-flicker.md](notes/03-qualcomm-text-flicker.md).
-- Upstream: profile and note ready on branch `suikoden-dev` (local), PR to `dev` not opened yet.
+- Upstream: profile pushed to the fork, branch [`suikoden-profile`](https://github.com/ydorb-design/peanuts-native/tree/suikoden-profile); PR to `dev` not opened yet.
 
 ## Game
 
